@@ -1,30 +1,30 @@
 class Codel < Formula
   desc "Compile, test and run Codel decision policies"
   homepage "https://github.com/corintai/Codel"
-  version "0.1.2"
+  version "0.1.3"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/corintai/Codel/releases/download/v#{version}/codel-cli-#{version}-darwin-arm64.tar.gz"
-      sha256 "c9476dc923643b9b4c2e23b8dc3579132271c6bd506d1edf69be1042a53fc46a"
+      sha256 "64bec9bbb15ef6be8ceea8fb3f0073112b40ff6f8b58dfa6a09659209f2f8690"
     end
 
     on_intel do
       url "https://github.com/corintai/Codel/releases/download/v#{version}/codel-cli-#{version}-darwin-x64.tar.gz"
-      sha256 "dbb56c2cac19b3e2012cb95f4511ffbb89ee4f95d1a3d84a60339ab33c66f389"
+      sha256 "4f2ee124ebc09bb04ffdc0c886c073e006481c7d8f17d229ba89fa8e818e7c8f"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/corintai/Codel/releases/download/v#{version}/codel-cli-#{version}-linux-arm64.tar.gz"
-      sha256 "650c465c79e81a6eca442b86bc9556b01f5f3aa1df647784bacc04c30e2e759b"
+      sha256 "4de40c9a045b504e6e0cb3fa905e71c628a54615c92f12b89ebe69a045e1f7e3"
     end
 
     on_intel do
       url "https://github.com/corintai/Codel/releases/download/v#{version}/codel-cli-#{version}-linux-x64.tar.gz"
-      sha256 "474d5cd3464b8aa76a52a503319d9c35a2b00a7d98155b66b32e8469d8fa2089"
+      sha256 "747db08383b8b3fb9f12a36c97879992140282f8ee578812c284598dc949a007"
     end
   end
 
