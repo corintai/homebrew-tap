@@ -6,8 +6,8 @@ The formula supports Intel x64 and ARM64.
 ```sh
 brew install corintai/tap/codel
 codel --version
-codel init --root demo
-codel test --root demo
+codel init --policy demo
+codel test --policy demo
 ```
 
 Upgrade with `brew update && brew upgrade corintai/tap/codel`.

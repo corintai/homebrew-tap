@@ -56,9 +56,9 @@ def render(version, sums, fetch):
   end
 
   test do
-    assert_equal "codel-cli #{version}", shell_output("#{bin}/codel --version").strip
-    system bin/"codel", "init", "--root", testpath/"demo"
-    system bin/"codel", "test", "--root", testpath/"demo"
+    assert_equal "codel-cli #{version} (Standard)", shell_output("#{bin}/codel --version").strip
+    system bin/"codel", "init", "--policy", testpath/"demo"
+    system bin/"codel", "test", "--policy", testpath/"demo"
   end
 end
 """
