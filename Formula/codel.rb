@@ -35,6 +35,6 @@ class Codel < Formula
   test do
     assert_equal "codel-cli #{version} (Standard)", shell_output("#{bin}/codel --version").strip
     system bin/"codel", "init", "--policy", testpath/"demo"
-    system bin/"codel", "test", "--policy", testpath/"demo"
+    system bin/"codel", "test", "--no-daemon", "--policy", testpath/"demo"
   end
 end
